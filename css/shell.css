@@ -586,10 +586,11 @@ body.home .sitefoot{display:none}
 .gm-it.a.hi{display:flex;align-items:center;gap:.8rem;padding:.45rem .6rem}
 .gm-it.a.hi .gm-ph{width:6.4rem;height:4.8rem;box-shadow:0 .1rem .35rem rgba(60,40,10,.25)}
 .gm-it.a.hi span{flex:1;min-width:0}
-.gm-mem.hi .gm-mc{height:14rem}
-.gm-mc .b.hi{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:.35rem;padding:.4rem}
-.gm-mc .b.hi .gm-ph{width:100%;height:auto;aspect-ratio:4/3;border-radius:.7rem}
-.gm-mc .b.hi .t{flex:1;display:grid;place-items:center;text-align:center;font-weight:800;font-size:.92rem;line-height:1.3}
+.gm-mc .f,.gm-mc .b{overflow:hidden} /* المحتوى لا يخرج من وجه البطاقة */
+.gm-mem.hi .gm-mc{height:min(13.2rem,calc((100vh - 22.5rem) / 3))}
+.gm-mc .b.hi{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:.25rem;padding:.4rem .45rem .3rem;overflow:hidden;min-height:0;box-sizing:border-box}
+.gm-mc .b.hi .gm-ph{flex:1 1 0;min-height:0;width:100%;height:auto;max-height:100%;object-fit:contain;object-position:center center;border-radius:.7rem;background:transparent}
+.gm-mc .b.hi .t{flex:0 0 auto;display:block;text-align:center;font-weight:800;font-size:.92rem;line-height:1.25;max-height:2.6em;overflow:hidden}
 .gm-chip.hi{display:inline-flex;align-items:center;gap:.6rem;padding:.4rem .8rem .4rem .6rem}
 .gm-chip.hi .gm-ph{width:4.4rem;height:3.3rem;border-radius:.5rem}
 .gm-chip.placed.hi{padding:.25rem .5rem}
@@ -597,7 +598,8 @@ body.home .sitefoot{display:none}
 @media (max-width:700px){
   .gm-it.a.hi{flex-direction:column;align-items:stretch;gap:.35rem;padding:.35rem}
   .gm-it.a.hi .gm-ph{width:100%;height:auto;aspect-ratio:4/3}
-  .gm-mem.hi .gm-mc{height:9.8rem}
-  .gm-mc .b.hi .t{font-size:.78rem}
+  .gm-mem.hi .gm-mc{height:auto;aspect-ratio:15/17}
+  .gm-mc .b.hi{padding:.3rem .28rem .22rem;gap:.15rem}
+  .gm-mc .b.hi .t{font-size:.72rem;max-height:2.6em}
   .gm-chip.hi .gm-ph{width:3.6rem;height:2.7rem}
 }
